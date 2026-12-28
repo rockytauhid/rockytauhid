@@ -9,8 +9,11 @@ and the logs only *sometimes* judge me.
 ## 🧠 What I Actually Do
 - Build backend services with **.NET** like it's a superpower  
 - Make SQL Server do things it probably wasn’t emotionally prepared for  
-- Keep distributed systems from becoming *distributed chaos*  
+- Keep distributed systems from becoming *distributed chaos*
+- Make some apps for the community and commercially
 - Use AI tools to speed things up (but not replace my brain… yet)
+- Outside work, I organize Sunday morning soccer in West End
+- and spend time going into the rabbit hole of setting up a Linux homelab.
 
 ---
 
@@ -30,6 +33,7 @@ and the logs only *sometimes* judge me.
 ---
 
 ## 🌐 Find Me Around the Internet
+- Portfolio: https://portfolio.rockytauhid.dev
 - Twitter: https://www.twitter.com/rockytauhid  
 - LinkedIn: https://www.linkedin.com/in/rockytauhid  
 
